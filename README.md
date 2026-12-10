@@ -65,8 +65,4 @@ The CARLA labels are generated automatically. A valid YOLO row does not guarante
 
 ## License
 
-No license has been selected yet. Until one is added, reuse and redistribution are not granted by this repository.
-
-## License
-
 [MIT License](LICENSE).
